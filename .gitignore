@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+still-*.png
+video_raw.mp4
+audio.wav
+render.log
